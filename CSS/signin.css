@@ -1,0 +1,160 @@
+/* ============================================
+   css/signin.css
+   Styles de la page d'inscription
+   (hérite de login.css + ajouts)
+   ============================================ */
+
+/* On réutilise les mêmes styles que login.css */
+/* Ce fichier ajoute les éléments spécifiques à l'inscription */
+
+.auth-container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #fff5f7 0%, #fff 100%);
+}
+
+.auth-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 48px 44px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+}
+
+.auth-logo {
+    text-align: center;
+    margin-bottom: 28px;
+}
+.auth-logo .logo-main {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--rouge);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.auth-logo .logo-sub {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--gris);
+    display: block;
+    margin-top: 2px;
+}
+
+.auth-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+.auth-box .sous-titre {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+/* Grille pour 2 champs côte à côte */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gris-fonce);
+    margin-bottom: 7px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Lato', sans-serif;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.form-group input:focus {
+    border-color: var(--rouge);
+    box-shadow: 0 0 0 3px rgba(200,16,46,0.08);
+}
+
+/* Barre de force du mot de passe */
+.force-mdp {
+    height: 4px;
+    background: var(--border);
+    border-radius: 2px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+.force-mdp-bar {
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s, background 0.3s;
+    border-radius: 2px;
+}
+.force-label {
+    font-size: 11px;
+    margin-top: 4px;
+    color: var(--gris);
+}
+
+/* Conditions générales */
+.cgu {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--gris-fonce);
+    margin-bottom: 20px;
+}
+.cgu input { margin-top: 2px; accent-color: var(--rouge); }
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: var(--rouge);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Lato', sans-serif;
+    transition: background 0.2s, transform 0.1s;
+}
+.btn-submit:hover { background: var(--rouge-fonce); transform: translateY(-1px); }
+
+.auth-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--gris-fonce);
+}
+.auth-footer a { color: var(--rouge); font-weight: 700; }
+
+.field-error {
+    color: var(--rouge);
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}
+
+.lien-rouge { color: var(--rouge); font-weight: 600; }
+
+@media (max-width: 480px) {
+    .auth-box { padding: 28px 18px; }
+    .form-row { grid-template-columns: 1fr; }
+} 
